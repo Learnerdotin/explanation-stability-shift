@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+xai-env/
+
+# Editors and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Local caches and secrets
+scikit_learn_data/
+.env
+*.log
+
+# Old experiment backups and scratch files (keep final results in results/)
+archive/
+results_*.csv
+test_*.py

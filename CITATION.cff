@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using these metadata."
+title: "Explanation stability under distribution shift: code and results"
+type: software
+authors:
+  - family-names: "[Surname]"
+    given-names: "[Given name]"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"
+version: 1.0.0
+date-released: "2026-MM-DD"
+license: MIT
+repository-code: "https://github.com/[username]/[repository]"
+# doi: "10.5281/zenodo.XXXXXXX"   # add after Zenodo archives the release
+keywords:
+  - explainable AI
+  - distribution shift
+  - permutation importance
+  - tabular data

@@ -1,0 +1,7 @@
+# Tested with Python 3.13.5. Replace the lower bounds with the exact versions
+# printed by the command in the README checklist before you publish.
+numpy>=1.26
+pandas==2.2.3
+scipy>=1.11
+scikit-learn==1.6.1
+matplotlib>=3.8
